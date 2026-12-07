@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título exibido na aba do navegador -->
+    <title>Automação Hidráulica - Alta Força e Precisão</title>
+
+    <!-- Script inline executado antes da renderização para evitar piscadas no Modo Escuro -->
+    <script>
+        if (localStorage.getItem("theme") === "dark") {
+            document.documentElement.classList.add("dark-mode");
+        }
+    </script>
+
+    <!-- Conexão com a folha de estilos externa (style.css)-->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho superior institucional do portal -->
+    <header>
+        <!-- Botão de alternância entre Modo Claro e Modo Escuro controlado pelo script.js -->
+        <button id="theme-toggle" class="btn-theme" aria-label="Alternar tema">🌙 Modo Escuro</button>
+        <!-- Título principal exibido no banner superior -->
+        <h1>Automação Hidráulica</h1>
+        <!-- Subtítulo descritivo do tema da página -->
+        <p>Densidade de potência extrema e controle suave com fluidos pressurizados</p>
+    </header>
+
+    <!-- Barra de navegação principal interligando todas as 5 páginas do portal -->
+    <nav>
+        <!-- Link para a página inicial (Visão Geral) -->
+        <a href="index-v3.html">Visão Geral</a>
+        <!-- Link para a página de Automação Elétrica -->
+        <a href="eletrica-v3.html">Automação Elétrica</a>
+        <!-- Link para a página de Automação Pneumática -->
+        <a href="pneumatica-v3.html">Automação Pneumática</a>
+        <!-- Link para a página de Automação Hidráulica -->
+        <a href="hidraulica-v3.html">Automação Hidráulica</a>
+        <!-- Link para a página de Exemplos Práticos -->
+        <a href="exemplos-v3.html">Exemplos Práticos</a>
+    </nav>
+
+    <!-- Container central onde o script.js injeta a barra de pesquisa, botões dos modais e os cartões de e-mail -->
+    <main>
+        <!-- Cartão de conteúdo da Seção 1 -->
+        <section class="card">
+            <!-- Subtítulo principal da seção -->
+            <h2>1. Princípios Físicos e Densidade de Potência</h2>
+            <!-- Parágrafo sobre o Princípio de Pascal -->
+            <p>A automação hidráulica utiliza líquidos praticamente incompressíveis — geralmente óleos minerais
+                aditivados ou fluidos sintéticos biodegradáveis — submetidos a pressões elevadas para transmitir força e
+                movimento. Baseando-se no Princípio de Pascal (onde a pressão aplicada a um fluido confinado
+                transmite-se integralmente em todas as direções), a hidráulica permite multiplicar forças de maneira
+                extraordinária com componentes relativamente compactos.</p>
+            <!-- Parágrafo sobre setores de aplicação -->
+            <p>Quando uma aplicação industrial exige dezenas ou centenas de toneladas de força, partidas suaves sob
+                carga máxima, retenção rígida de posição ou controle preciso de velocidade em equipamentos pesados, a
+                hidráulica torna-se insubstituível. Ela domina setores como siderurgia, mineração, injeção de plásticos,
+                prensas de estamparia automotiva, máquinas agrícolas e equipamentos de construção civil.</p>
+
+            <!-- Subtítulo secundário -->
+            <h3>Cuidados com Filtragem e Temperatura do Fluido</h3>
+            <!-- Parágrafo sobre manutenção e filtragem -->
+            <p>Mais de 75% das falhas em sistemas hidráulicos ocorrem devido à contaminação do óleo por partículas
+                sólidas microscópicas ou água, além do superaquecimento. Por isso, unidades hidráulicas modernas contam
+                com filtros de retorno e pressão de alta eficiência (norma ISO 4406), trocadores de calor e sensores
+                contínuos de nível e temperatura.</p>
+
+            <!-- Botão vinculado ao script.js para abrir o bloco técnico abaixo no Modal -->
+            <button class="btn btn-toggle" data-target="detalhes-hidraulica">Ver Detalhes Técnicos</button>
+
+            <!-- Bloco de detalhes técnicos vinculado ao botão acima -->
+            <div id="detalhes-hidraulica" class="info-extra">
+                <p><strong>Pressões de Operação e Eletro-hidráulica Proporcional:</strong> Enquanto a pneumática
+                    trabalha em torno de 6 bar, sistemas hidráulicos industriais operam rotineiramente entre <strong>100
+                        e 350 bar</strong> (ultrapassando 700 bar em ferramentas de torque e macacos especiais). Com o
+                    uso de <em>válvulas proporcionais e servoválvulas</em>, um CLP consegue modular continuamente a
+                    vazão e a pressão, garantindo rampas suaves de aceleração e frenagem sem golpes de aríete.</p>
+            </div>
+        </section>
+
+        <!-- Cartão de conteúdo da Seção 2 -->
+        <section class="card">
+            <!-- Subtítulo principal da seção -->
+            <h2>2. Componentes Essenciais de um Circuito Hidráulico</h2>
+            <!-- Parágrafo introdutório -->
+            <p>Diferente da pneumática, onde o ar é descartado na atmosfera após o uso, o circuito hidráulico opera em
+                ciclo fechado, fazendo o fluido retornar constantemente ao tanque:</p>
+
+            <!-- Lista não ordenada dos componentes hidráulicos -->
+            <ul>
+                <!-- Item de lista sobre Power Pack -->
+                <li><strong>Unidade Hidráulica (Power Pack):</strong> Coração do sistema, composta pelo reservatório de
+                    óleo, motor elétrico de acionamento, bomba hidráulica (de engrenagens, palhetas ou pistões axiais) e
+                    visor de nível.</li>
+                <!-- Item de lista sobre válvulas de alívio -->
+                <li><strong>Válvulas Limitadoras de Pressão (Válvulas de Alívio):</strong> Dispositivos essenciais de
+                    segurança que desviam o óleo de volta ao tanque caso a pressão ultrapasse o limite seguro, evitando
+                    rupturas de mangueiras e cilindros.</li>
+                <!-- Item de lista sobre válvulas proporcionais -->
+                <li><strong>Válvulas Direcionais e Proporcionais:</strong> Controlam o sentido do fluxo de óleo para os
+                    atuadores e permitem variar gradualmente a velocidade e a força aplicada conforme um sinal analógico
+                    (0-10V ou 4-20mA).</li>
+                <!-- Item de lista sobre cilindros e motores -->
+                <li><strong>Cilindros e Motores Hidráulicos:</strong> Cilindros de dupla ação com hastes cromadas
+                    reforçadas para movimentos lineares pesados, e motores hidráulicos capazes de gerar altíssimo torque
+                    em baixas rotações.</li>
+                <!-- Item de lista sobre acumuladores -->
+                <li><strong>Acumuladores Hidropneumáticos:</strong> Vasos de pressão carregados com gás nitrogênio que
+                    armazenam energia hidráulica para suprir picos rápidos de vazão, amortecer pulsações ou garantir
+                    movimentos de emergência na falta de energia elétrica.</li>
+            </ul>
+        </section>
+
+        <!-- Barra de navegação sequencial inferior -->
+        <div class="page-nav">
+            <!-- Link para a página anterior -->
+            <a href="pneumatica-v3.html">&larr; Anterior: Automação Pneumática</a>
+            <!-- Link para a próxima página -->
+            <a href="exemplos-v3.html">Próximo: Exemplos Práticos &rarr;</a>
+        </div>
+    </main>
+
+    <!-- Rodapé institucional comum a todas as páginas -->
+    <footer>
+        <!-- Parágrafo com informações de direitos autorais -->
+        <p>&copy; 2026 Guia Completo de Automação Industrial - Todos os direitos reservados</p>
+    </footer>
+
+    <!-- Conexão com o arquivo JavaScript externo (script.js) -->
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título exibido na aba do navegador -->
+    <title>Automação Industrial - Visão Geral Completa</title>
+
+    <!-- Script inline executado antes da renderização para evitar piscadas no Modo Escuro -->
+    <script>
+        if (localStorage.getItem("theme") === "dark") {
+            document.documentElement.classList.add("dark-mode");
+        }
+    </script>
+
+    <!-- Conexão com a folha de estilos externa (style.css) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho superior institucional do portal -->
+    <header>
+        <!-- Botão de alternância entre Modo Claro e Modo Escuro controlado pelo script.js -->
+        <button id="theme-toggle" class="btn-theme" aria-label="Alternar tema">🌙 Modo Escuro</button>
+        <!-- Título principal exibido no banner superior -->
+        <h1>Portal da Automação Industrial</h1>
+        <!-- Subtítulo descritivo do tema da página -->
+        <p>Fundamentos, história, arquitetura e o futuro da Indústria 4.0</p>
+    </header>
+
+    <!-- Barra de navegação principal interligando todas as 5 páginas do portal -->
+    <nav>
+        <!-- Link para a página inicial (Visão Geral) -->
+        <a href="index-v3.html">Visão Geral</a>
+        <!-- Link para a página de Automação Elétrica -->
+        <a href="eletrica-v3.html">Automação Elétrica</a>
+        <!-- Link para a página de Automação Pneumática -->
+        <a href="pneumatica-v3.html">Automação Pneumática</a>
+        <!-- Link para a página de Automação Hidráulica -->
+        <a href="hidraulica-v3.html">Automação Hidráulica</a>
+        <!-- Link para a página de Exemplos Práticos -->
+        <a href="exemplos-v3.html">Exemplos Práticos</a>
+    </nav>
+
+    <!-- Container central onde o script.js injeta a barra de pesquisa, botões dos modais e os cartões de e-mail -->
+    <main>
+        <!-- Cartão de conteúdo da Seção 1 -->
+        <section class="card">
+            <!-- Subtítulo principal da seção -->
+            <h2>1. O que é Automação Industrial e sua Evolução Histórica</h2>
+            <!-- Parágrafo introdutório -->
+            <p>A automação industrial consiste na integração de tecnologias mecânicas, elétricas, eletrônicas e
+                computacionais para operar máquinas, linhas de montagem e processos produtivos com o mínimo ou nenhuma
+                intervenção humana direta. Diferente da simples mecanização — que apenas substitui o esforço físico
+                muscular por máquinas —, a automação introduz a capacidade de monitoramento, tomada de decisão lógica e
+                autocorreção em tempo real.</p>
+            <!-- Parágrafo sobre as revoluções industriais -->
+            <p>Historicamente, a automação evoluiu em quatro grandes ondas: começou na Primeira Revolução Industrial com
+                máquinas a vapor e reguladores centrífugos; avançou na Segunda Revolução com linhas de montagem em massa
+                e relés eletromecânicos; consolidou-se na Terceira Revolução (década de 1970) com o surgimento dos
+                Controladores Lógicos Programáveis (CLPs) e robôs industriais; e hoje vive a Quarta Revolução Industrial
+                (Indústria 4.0), marcada pela Internet das Coisas Industrial (IIoT), computação em nuvem, gêmeos
+                digitais e inteligência artificial aplicada à manutenção preditiva.</p>
+
+            <!-- Subtítulo secundário -->
+            <h3>Malha Aberta vs. Malha Fechada</h3>
+            <!-- Parágrafo explicativo sobre sistemas de controle -->
+            <p>Nos sistemas em malha aberta, o controlador envia um comando ao atuador sem verificar o resultado final
+                (como uma esteira que gira por tempo fixo). Já nos sistemas em malha fechada, sensores medem
+                continuamente a variável controlada (temperatura, pressão, posição) e enviam esse sinal de volta ao
+                controlador (realimentação ou feedback), permitindo ajustes automáticos e precisos diante de qualquer
+                perturbação externa.</p>
+
+            <!-- Botão vinculado ao script.js para abrir o bloco técnico abaixo no Modal -->
+            <button class="btn btn-toggle" data-target="detalhes-index">Ver Detalhes Técnicos</button>
+
+            <!-- Bloco de detalhes técnicos vinculado ao botão acima -->
+            <div id="detalhes-index" class="info-extra">
+                <p><strong>Arquitetura da Pirâmide da Automação:</strong> A estrutura clássica de uma fábrica
+                    automatizada divide-se em 5 níveis hierárquicos: <strong>Nível 1 (Chão de Fábrica):</strong>
+                    sensores e atuadores físicos; <strong>Nível 2 (Controle):</strong> CLPs, CNCs e controladores de
+                    processos; <strong>Nível 3 (Supervisão):</strong> sistemas SCADA e IHMs que permitem aos operadores
+                    visualizar a planta; <strong>Nível 4 (Gerenciamento da Planta - MES):</strong> rastreabilidade de
+                    lotes, qualidade e OEE; e <strong>Nível 5 (Corporativo - ERP):</strong> planejamento financeiro,
+                    compras e logística global.</p>
+            </div>
+        </section>
+
+        <!-- Cartão de conteúdo da Seção 2 -->
+        <section class="card">
+            <!-- Subtítulo principal da seção -->
+            <h2>2. Pilares Estratégicos e Benefícios na Indústria Moderna</h2>
+            <!-- Parágrafo introdutório -->
+            <p>Investir em automação deixou de ser apenas uma estratégia de redução de custos operacionais para se
+                tornar um requisito essencial de sobrevivência e competitividade global. Sistemas automatizados garantem
+                que fábricas operem de forma ininterrupta (regime 24/7) mantendo exatamente o mesmo padrão dimensional e
+                qualitativo da primeira à milionésima peça produzida.</p>
+
+            <!-- Lista não ordenada dos benefícios estratégicos -->
+            <ul>
+                <!-- Item de lista sobre produtividade -->
+                <li><strong>Alta Produtividade e Eficiência Global (OEE):</strong> Redução drástica dos tempos de ciclo
+                    (takt time), eliminação de gargalos operacionais e aproveitamento máximo da capacidade instalada das
+                    máquinas.</li>
+                <!-- Item de lista sobre segurança -->
+                <li><strong>Segurança Operacional e Ergonomia (NR-12):</strong> Substituição direta de trabalhadores em
+                    tarefas repetitivas (prevenindo LER/DORT) e em ambientes insalubres, tóxicos, explosivos ou com
+                    temperaturas extremas.</li>
+                <!-- Item de lista sobre qualidade -->
+                <li><strong>Rastreabilidade e Controle de Qualidade:</strong> Registro automático de cada etapa de
+                    fabricação, permitindo identificar rapidamente a origem de qualquer desvio e reduzindo o desperdício
+                    de matéria-prima e energia.</li>
+                <!-- Item de lista sobre flexibilidade -->
+                <li><strong>Flexibilidade de Manufatura:</strong> Com linhas programáveis, uma mesma célula robótica
+                    pode alternar rapidamente entre diferentes modelos de produtos apenas carregando uma nova receita no
+                    sistema supervisório.</li>
+            </ul>
+        </section>
+
+        <!-- Barra de navegação sequencial inferior -->
+        <div class="page-nav">
+            <!-- Elemento vazio à esquerda para alinhar o botão Próximo à direita -->
+            <span></span>
+            <!-- Link para a próxima página -->
+            <a href="eletrica-v3.html">Próximo: Automação Elétrica &rarr;</a>
+        </div>
+    </main>
+
+    <!-- Rodapé institucional comum a todas as páginas -->
+    <footer>
+        <!-- Parágrafo com informações de direitos autorais -->
+        <p>&copy; 2026 Guia Completo de Automação Industrial - Todos os direitos reservados</p>
+    </footer>
+
+    <!-- Conexão com o arquivo JavaScript externo (script.js) -->
+    <script src="script.js"></script>
+</body>
+
+</html>

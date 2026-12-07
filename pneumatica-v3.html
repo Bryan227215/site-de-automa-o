@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título exibido na aba do navegador -->
+    <title>Automação Pneumática - Ar Comprimido e Velocidade</title>
+
+    <!-- Script inline executado antes da renderização para evitar piscadas no Modo Escuro -->
+    <script>
+        if (localStorage.getItem("theme") === "dark") {
+            document.documentElement.classList.add("dark-mode");
+        }
+    </script>
+
+    <!-- Conexão com a folha de estilos externa (style.css) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho superior institucional do portal -->
+    <header>
+        <!-- Botão de alternância entre Modo Claro e Modo Escuro controlado pelo script.js -->
+        <button id="theme-toggle" class="btn-theme" aria-label="Alternar tema">🌙 Modo Escuro</button>
+        <!-- Título principal exibido no banner superior -->
+        <h1>Automação Pneumática</h1>
+        <!-- Subtítulo descritivo do tema da página -->
+        <p>Agilidade, limpeza operacional e simplicidade com energia do ar comprimido</p>
+    </header>
+
+    <!-- Barra de navegação principal interligando todas as 5 páginas do portal -->
+    <nav>
+        <!-- Link para a página inicial (Visão Geral) -->
+        <a href="index-v3.html">Visão Geral</a>
+        <!-- Link para a página de Automação Elétrica -->
+        <a href="eletrica-v3.html">Automação Elétrica</a>
+        <!-- Link para a página de Automação Pneumática -->
+        <a href="pneumatica-v3.html">Automação Pneumática</a>
+        <!-- Link para a página de Automação Hidráulica -->
+        <a href="hidraulica-v3.html">Automação Hidráulica</a>
+        <!-- Link para a página de Exemplos Práticos -->
+        <a href="exemplos-v3.html">Exemplos Práticos</a>
+    </nav>
+
+    <!-- Container central onde o script.js injeta a barra de pesquisa, botões dos modais e os cartões de e-mail -->
+    <main>
+        <!-- Cartão de conteúdo da Seção 1 -->
+        <section class="card">
+            <!-- Subtítulo principal da seção -->
+            <h2>1. Fundamentos e Vantagens do Ar Comprimido</h2>
+            <!-- Parágrafo sobre o uso do ar comprimido -->
+            <p>A automação pneumática utiliza o ar atmosférico comprimido mecanicamente como fluido de trabalho para
+                transmitir energia e executar movimentos lineares ou rotativos. Por utilizar um recurso abundante, limpo
+                e seguro, a pneumática é amplamente preferida em indústrias alimentícias, farmacêuticas, de bebidas,
+                embalagens e linhas de montagem eletrônica.</p>
+            <!-- Parágrafo sobre vantagens dos atuadores pneumáticos -->
+            <p>Uma das maiores vantagens dos atuadores pneumáticos é a altíssima velocidade de deslocamento e a
+                simplicidade construtiva. Além disso, o ar comprimido é insensível a variações bruscas de temperatura,
+                não gera faíscas elétricas (sendo ideal para atmosferas explosivas) e não provoca contaminação ambiental
+                em caso de pequenos vazamentos, ao contrário dos óleos hidráulicos.</p>
+
+            <!-- Subtítulo secundário -->
+            <h3>Limitações Físicas e Eficiência Energética</h3>
+            <!-- Parágrafo sobre limitações e eficiência -->
+            <p>Como o ar é um gás altamente compressível, sistemas pneumáticos não são indicados para movimentar cargas
+                extremamente pesadas nem para manter posições intermediárias exatas sob cargas variáveis. Além disso, a
+                geração de ar comprimido possui alto custo energético, tornando indispensável a detecção periódica de
+                vazamentos nas tubulações e o dimensionamento correto dos cilindros.</p>
+
+            <!-- Botão vinculado ao script.js para abrir o bloco técnico abaixo no Modal -->
+            <button class="btn btn-toggle" data-target="detalhes-pneumatica">Ver Detalhes Técnicos</button>
+
+            <!-- Bloco de detalhes técnicos vinculado ao botão acima -->
+            <div id="detalhes-pneumatica" class="info-extra">
+                <p><strong>Parâmetros Técnicos e Eletropneumática:</strong> A pressão padrão de trabalho nas redes
+                    industriais situa-se entre <strong>6 e 8 bar</strong> (cerca de 87 a 116 psi). Atualmente,
+                    utiliza-se majoritariamente a <em>Eletropneumática</em>, onde válvulas direcionais são acionadas por
+                    bobinas solenoides comandadas diretamente por um CLP ou por ilhas de válvulas conectadas em rede.
+                </p>
+            </div>
+        </section>
+
+        <!-- Cartão de conteúdo da Seção 2 -->
+        <section class="card">
+            <!-- Subtítulo principal da seção -->
+            <h2>2. Cadeia de Geração, Preparação e Atuação Pneumática</h2>
+            <!-- Parágrafo introdutório -->
+            <p>Para que um sistema pneumático tenha longa vida útil sem desgaste prematuro das vedações internas, o ar
+                precisa passar por etapas rigorosas antes de chegar aos cilindros:</p>
+
+            <!-- Lista não ordenada dos componentes pneumáticos -->
+            <ul>
+                <!-- Item de lista sobre compressor -->
+                <li><strong>Compressor e Reservatório Pulmão:</strong> O compressor (de pistão ou parafuso) suga o ar
+                    atmosférico e eleva sua pressão; o reservatório estabiliza a pressão da rede e auxilia na
+                    condensação inicial da umidade.</li>
+                <!-- Item de lista sobre secador -->
+                <li><strong>Secador de Ar Comprimido:</strong> Remove o vapor de água do ar comprimido (por refrigeração
+                    ou adsorção), evitando corrosão nas tubulações e falhas nas válvulas.</li>
+                <!-- Item de lista sobre Lubrefil -->
+                <li><strong>Unidade de Conservação (Conjunto Lubrefil):</strong> Instalada na entrada de cada máquina,
+                    realiza a filtragem de partículas sólidas, a regulagem precisa da pressão de trabalho e, quando
+                    necessário, a lubrificação por névoa de óleo.</li>
+                <!-- Item de lista sobre válvulas -->
+                <li><strong>Válvulas Direcionais e Reguladoras de Fluxo:</strong> As válvulas direcionais (como 3/2 ou
+                    5/2 vias) direcionam o ar para avançar ou recuar os cilindros, enquanto as reguladoras de fluxo
+                    controlam a velocidade do movimento.</li>
+                <!-- Item de lista sobre atuadores -->
+                <li><strong>Atuadores Pneumáticos e Garras a Vácuo:</strong> Incluem cilindros de simples e dupla ação,
+                    atuadores sem haste, cilindros rotativos e geradores de vácuo (efeito Venturi) com ventosas para
+                    manipulação rápida de peças.</li>
+            </ul>
+        </section>
+
+        <!-- Barra de navegação sequencial inferior -->
+        <div class="page-nav">
+            <!-- Link para a página anterior -->
+            <a href="eletrica-v3.html">&larr; Anterior: Automação Elétrica</a>
+            <!-- Link para a próxima página -->
+            <a href="hidraulica-v3.html">Próximo: Automação Hidráulica &rarr;</a>
+        </div>
+    </main>
+
+    <!-- Rodapé institucional comum a todas as páginas -->
+    <footer>
+        <!-- Parágrafo com informações de direitos autorais -->
+        <p>&copy; 2026 Guia Completo de Automação Industrial - Todos os direitos reservados</p>
+    </footer>
+
+    <!-- Conexão com o arquivo JavaScript externo (script.js) -->
+    <script src="script.js"></script>
+</body>
+
+</html>

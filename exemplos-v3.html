@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título exibido na aba do navegador -->
+    <title>Exemplos Práticos de Automação Integrada</title>
+
+    <script>
+        if (localStorage.getItem("theme") === "dark") {
+            document.documentElement.classList.add("dark-mode");
+        }
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho superior institucional do portal -->
+    <header>
+        <!-- Botão de alternância entre Modo Claro e Modo Escuro controlado pelo script.js -->
+        <button id="theme-toggle" class="btn-theme" aria-label="Alternar tema">🌙 Modo Escuro</button>
+        <!-- Título principal exibido no banner superior -->
+        <h1>Exemplos Práticos na Indústria</h1>
+        <!-- Subtítulo descritivo do tema da página -->
+        <p>Estudos de caso reais combinando elétrica, pneumática, hidráulica e software</p>
+    </header>
+
+    <!-- Barra de navegação principal interligando todas as 5 páginas do portal -->
+    <nav>
+        <!-- Link para a página inicial (Visão Geral) -->
+        <a href="index-v3.html">Visão Geral</a>
+        <!-- Link para a página de Automação Elétrica -->
+        <a href="eletrica-v3.html">Automação Elétrica</a>
+        <!-- Link para a página de Automação Pneumática -->
+        <a href="pneumatica-v3.html">Automação Pneumática</a>
+        <!-- Link para a página de Automação Hidráulica -->
+        <a href="hidraulica-v3.html">Automação Hidráulica</a>
+        <!-- Link para a página de Exemplos Práticos -->
+        <a href="exemplos-v3.html">Exemplos Práticos</a>
+    </nav>
+
+    <!-- Container central onde o script.js injeta a barra de pesquisa, botões dos modais e os cartões de e-mail -->
+    <main>
+        <!-- Cartão de conteúdo da Seção 1 -->
+        <section class="card">
+            <!-- Subtítulo principal da seção -->
+            <h2>1. Linha de Envase e Rotulagem de Bebidas (Elétrica + Pneumática)</h2>
+            <!-- Parágrafo sobre transporte de garrafas -->
+            <p>Em uma fábrica moderna de refrigerantes ou sucos, milhares de garrafas passam por minuto pelas esteiras
+                transportadoras. Motores elétricos trifásicos acionados por inversores de frequência sincronizam a
+                velocidade de cada trecho da esteira para evitar que as garrafas tombem ou se choquem durante o
+                transporte.</p>
+            <!-- Parágrafo sobre inspeção e rejeição -->
+            <p>Na etapa de inspeção de qualidade, sensores ópticos de alta velocidade e câmeras de visão computacional
+                verificam em milissegundos se a garrafa está corretamente tampada, se o nível de líquido está dentro da
+                tolerância e se o rótulo foi colado sem rugas. Caso uma garrafa apresente defeito, o CLP calcula o tempo
+                exato de deslocamento e dispara uma válvula eletropneumática conectada a um cilindro de resposta
+                ultra-rápida, expulsando apenas a garrafa defeituosa para uma calha de descarte sem interromper o fluxo
+                da produção.</p>
+        </section>
+
+        <!-- Cartão de conteúdo da Seção 2 -->
+        <section class="card">
+            <!-- Subtítulo principal da seção -->
+            <h2>2. Prensa Hidráulica de Estamparia Automotiva (Elétrica + Hidráulica)</h2>
+            <!-- Parágrafo sobre conformação de aço -->
+            <p>Na fabricação de carrocerias de automóveis, chapas planas de aço de alta resistência precisam ser
+                conformadas no formato tridimensional de portas, capôs e tetos. Esse processo exige forças de
+                conformação que variam entre 500 e 2.000 toneladas, algo viável apenas por meio de grandes cilindros
+                hidráulicos.</p>
+            <!-- Parágrafo sobre segurança e precisão -->
+            <p>Durante o ciclo, cortinas de luz de segurança e scanners a laser monitoram toda a área frontal da prensa,
+                interrompendo imediatamente o movimento caso qualquer pessoa se aproxime. Transdutores lineares
+                magnetostrictivos medem a posição do martelo da prensa com precisão centesimal, enquanto válvulas
+                proporcionais eletro-hidráulicas reduzem a velocidade pouco antes do contato com a chapa metálica,
+                garantindo estampagem perfeita sem rasgar o aço.</p>
+        </section>
+
+        <!-- Cartão de conteúdo da Seção 3 -->
+        <section class="card">
+            <!-- Subtítulo principal da seção -->
+            <h2>3. Centro de Distribuição Logístico Automatizado (Integração Total)</h2>
+            <!-- Parágrafo sobre identificação e WMS -->
+            <p>Nos grandes centros de distribuição de comércio eletrônico, caixas de diferentes tamanhos e pesos
+                circulam por quilômetros de transportadores contínuos. Leitores fixos omnidirecionais de código de
+                barras e antenas RFID identificam cada pacote em movimento e consultam o sistema de gerenciamento de
+                armazém (WMS) em tempo real.</p>
+            <!-- Parágrafo sobre triagem pneumática -->
+            <p>Com base no CEP de destino de cada encomenda, o sistema supervisório comanda desviadores
+                eletropneumáticos (sorters) que empurram ou direcionam cada caixa exatamente para a rampa correspondente
+                ao caminhão daquela rota, processando mais de 10.000 pacotes por hora com índice de erro próximo a zero.
+            </p>
+
+            <!-- Botão vinculado ao script.js para abrir o bloco técnico abaixo no Modal -->
+            <button class="btn btn-toggle" data-target="detalhes-exemplos">Ver Detalhes Técnicos</button>
+
+            <!-- Bloco de detalhes técnicos vinculado ao botão acima -->
+            <div id="detalhes-exemplos" class="info-extra">
+                <p><strong>O Paradigma da Automação Híbrida:</strong> Na engenharia industrial contemporânea, raramente
+                    uma tecnologia é aplicada de forma isolada. O padrão ouro é a <strong>integração eletromecânica e
+                        eletrofluídica</strong>: a eletrônica e o software fornecem a inteligência, o sensoriamento e a
+                    conectividade; a pneumática entrega velocidade e leveza; e a hidráulica fornece a força bruta
+                    controlada.</p>
+            </div>
+        </section>
+
+        <!-- Barra de navegação sequencial inferior -->
+        <div class="page-nav">
+            <!-- Link para a página anterior -->
+            <a href="hidraulica-v3.html">&larr; Anterior: Automação Hidráulica</a>
+            <!-- Link para voltar à página inicial -->
+            <a href="index-v3.html">Voltar ao Início &#8634;</a>
+        </div>
+    </main>
+
+    <!-- Rodapé institucional comum a todas as páginas -->
+    <footer>
+        <!-- Parágrafo com informações de direitos autorais -->
+        <p>&copy; 2026 Guia Completo de Automação Industrial - Todos os direitos reservados</p>
+    </footer>
+
+    <!-- Conexão com o arquivo JavaScript externo (script.js) -->
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automação Elétrica - Controle, Potência e Sensores</title>
+
+    <!-- Script inline executado antes da renderização para evitar piscadas no Modo Escuro -->
+    <script>
+        if (localStorage.getItem("theme") === "dark") {
+            document.documentElement.classList.add("dark-mode");
+        }
+    </script>
+
+    <!-- Conexão com a folha de estilos externa (style.css) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <!-- Botão de alternância entre Modo Claro e Modo Escuro controlado pelo script.js -->
+        <button id="theme-toggle" class="btn-theme" aria-label="Alternar tema">🌙 Modo Escuro</button>
+        <!-- Título principal exibido no banner superior -->
+        <h1>Automação Elétrica</h1>
+        <!-- Subtítulo descritivo do tema da página -->
+        <p>O cérebro lógico, o sensoriamento e o acionamento de potência da indústria</p>
+    </header>
+
+    <!-- Barra de navegação principal interligando todas as 5 páginas do portal -->
+    <nav>
+        <!-- Link para a página inicial (Visão Geral) -->
+        <a href="index-v3.html">Visão Geral</a>
+        <!-- Link para a página de Automação Elétrica -->
+        <a href="eletrica-v3.html">Automação Elétrica</a>
+        <!-- Link para a página de Automação Pneumática -->
+        <a href="pneumatica-v3.html">Automação Pneumática</a>
+        <!-- Link para a página de Automação Hidráulica -->
+        <a href="hidraulica-v3.html">Automação Hidráulica</a>
+        <!-- Link para a página de Exemplos Práticos -->
+        <a href="exemplos-v3.html">Exemplos Práticos</a>
+    </nav>
+
+    <!-- Container central onde o script.js injeta a barra de pesquisa, botões dos modais e os cartões de e-mail -->
+    <main>
+        <!-- Cartão de conteúdo da Seção 1 -->
+        <section class="card">
+            <!-- Subtítulo principal da seção -->
+            <h2>1. Arquitetura de Comando e Potência</h2>
+            <!-- Parágrafo sobre circuitos de potência e comando -->
+            <p>A automação elétrica é a espinha dorsal de praticamente todo sistema industrial moderno. Ela divide-se
+                conceitualmente em dois grandes circuitos que trabalham em harmonia: o circuito de potência (força),
+                responsável por conduzir elevadas correntes e tensões para alimentar motores trifásicos, resistências de
+                aquecimento e grandes cargas; e o circuito de comando (controle), que opera geralmente em baixa tensão
+                (24V CC) para garantir segurança e processar sinais lógicos de sensores, botoeiras e controladores.</p>
+            <!-- Parágrafo sobre a evolução para CLPs -->
+            <p>A grande revolução dessa área ocorreu quando a antiga lógica a relés — que exigia painéis gigantescos
+                cheios de fios rígidos e difíceis de modificar — foi substituída pelos Controladores Lógicos
+                Programáveis (CLPs). Com o CLP, toda a lógica de intertravamento, temporização e contagem passou a ser
+                feita via software, reduzindo o espaço físico dos painéis e facilitando diagnósticos rápidos de falhas.
+            </p>
+
+            <!-- Subtítulo secundário -->
+            <h3>Redes Industriais e Comunicação</h3>
+            <!-- Parágrafo sobre protocolos industriais -->
+            <p>Em vez de passar centenas de cabos individuais entre o painel e as máquinas, a automação elétrica moderna
+                utiliza protocolos de comunicação industrial determinísticos, como PROFINET, EtherNet/IP, Modbus TCP/RTU
+                e IO-Link. Esses barramentos permitem que sensores e inversores enviem não apenas o estado de
+                liga/desliga, mas também dados de diagnóstico, temperatura interna e horas de operação.</p>
+
+            <!-- Botão vinculado ao script.js para abrir o bloco técnico abaixo no Modal -->
+            <button class="btn btn-toggle" data-target="detalhes-eletrica">Ver Detalhes Técnicos</button>
+
+            <!-- Bloco de detalhes técnicos vinculado ao botão acima -->
+            <div id="detalhes-eletrica" class="info-extra">
+                <p><strong>Norma IEC 61131-3 e Linguagens de CLP:</strong> A norma internacional IEC 61131-3 padroniza
+                    cinco linguagens para programação de CLPs: <strong>Ladder (LD)</strong>, baseada em diagramas
+                    elétricos de contatos e bobinas; <strong>Diagrama de Blocos Funcionais (FBD)</strong>, ideal para
+                    controle contínuo; <strong>Texto Estruturado (ST)</strong>, semelhante ao Pascal/C para cálculos
+                    complexos; <strong>Lista de Instruções (IL)</strong>; e <strong>Sequenciamento Gráfico de Funções
+                        (SFC / Grafcet)</strong>.</p>
+            </div>
+        </section>
+
+        <!-- Cartão de conteúdo da Seção 2 -->
+        <section class="card">
+            <!-- Subtítulo principal da seção -->
+            <h2>2. Principais Dispositivos da Automação Elétrica</h2>
+            <!-- Parágrafo introdutório -->
+            <p>Um painel e uma linha automatizada eletricamente dependem da integração precisa entre elementos de
+                entrada (sensores), processamento (controladores) e saída (acionadores):</p>
+
+            <!-- Lista não ordenada dos dispositivos -->
+            <ul>
+                <!-- Item de lista sobre CLP -->
+                <li><strong>CLP (Controlador Lógico Programável):</strong> Computador industrial robusto, resistente a
+                    ruídos eletromagnéticos, vibrações e variações térmicas, encarregado de ler entradas, executar o
+                    programa e acionar saídas em milissegundos.</li>
+                <!-- Item de lista sobre inversores -->
+                <li><strong>Inversores de Frequência e Soft-Starters:</strong> Dispositivos eletrônicos de potência que
+                    controlam a partida, a parada, a velocidade e o torque de motores de indução trifásicos, gerando
+                    grande economia de energia elétrica.</li>
+                <!-- Item de lista sobre servomotores -->
+                <li><strong>Servomotores e Servoacionamentos:</strong> Conjuntos de altíssima precisão com encoder
+                    integrado, indispensáveis em máquinas CNC, robôs articulados e embaladoras de alta velocidade onde o
+                    posicionamento angular exato é crítico.</li>
+                <!-- Item de lista sobre sensores -->
+                <li><strong>Sensores Industriais Diversos:</strong> Sensores indutivos (detectam metais sem contato),
+                    capacitivos (detectam líquidos, plásticos e grãos), fotoelétricos (feixe de luz) e ultrassônicos
+                    (medição de nível e distância).</li>
+                <!-- Item de lista sobre IHM -->
+                <li><strong>IHM (Interface Homem-Máquina):</strong> Telas sensíveis ao toque instaladas nos painéis que
+                    permitem ao operador visualizar alarmes, ajustar parâmetros de produção e comandar ciclos manuais ou
+                    automáticos.</li>
+            </ul>
+        </section>
+
+        <!-- Barra de navegação sequencial inferior -->
+        <div class="page-nav">
+            <!-- Link para a página anterior -->
+            <a href="index-v3.html">&larr; Anterior: Visão Geral</a>
+            <!-- Link para a próxima página -->
+            <a href="pneumatica-v3.html">Próximo: Automação Pneumática &rarr;</a>
+        </div>
+    </main>
+
+    <!-- Rodapé institucional comum a todas as páginas -->
+    <footer>
+        <!-- Parágrafo com informações de direitos autorais -->
+        <p>&copy; 2026 Guia Completo de Automação Industrial - Todos os direitos reservados</p>
+    </footer>
+
+    <!-- Conexão com o arquivo JavaScript externo (script.js) -->
+    <script src="script.js"></script>
+</body>
+
+</html>
